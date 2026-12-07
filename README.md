@@ -36,6 +36,18 @@ for item in client.dataset(run['defaultDatasetId']).iterate_items():
     print(item['title'], item['url'])
 ```
 
+## Ready-made recipes
+
+Small Python scripts in [`examples/`](examples) (standard library only, set `APIFY_TOKEN` and run):
+
+| Script | What it does |
+|---|---|
+| [`marketplace_to_telegram.py`](examples/marketplace_to_telegram.py) | Sends new Facebook Marketplace listings and price drops to a Telegram chat. |
+| [`competitor_ads_to_slack.py`](examples/competitor_ads_to_slack.py) | Posts a competitor's new Facebook and Instagram ads to Slack. |
+| [`new_jobs_to_csv.py`](examples/new_jobs_to_csv.py) | Appends newly posted jobs from company career pages to a CSV file. |
+| [`youtube_transcript.py`](examples/youtube_transcript.py) | Prints a YouTube video's transcript as plain text. |
+| [`news_digest.py`](examples/news_digest.py) | Builds a Markdown news digest for your topics from Google News. |
+
 ## Monitor mode
 
 Every monitor remembers what it returned before. Set `monitorMode` to `new` (or `newOrPriceChanged` for Marketplace), give the run a stable `monitorName`, and put it on an Apify schedule. The first run returns everything; later runs return only new items, so you pay only for what is new and can pipe the output straight to Slack, Telegram, email or a spreadsheet.
