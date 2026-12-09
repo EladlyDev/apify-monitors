@@ -1,6 +1,6 @@
 # Web monitors on Apify: get only what is new
 
-Eleven ready-to-run scrapers and monitors by [EladlyDev](https://apify.com/eladlydev). Each one reads public pages without a login, returns clean JSON, and can run on a schedule so that every run returns **only what changed since the last run**: new listings, new ads, new jobs, new posts, new articles.
+Twelve ready-to-run scrapers and monitors by [EladlyDev](https://apify.com/eladlydev). Each one reads public pages without a login, returns clean JSON, and can run on a schedule so that every run returns **only what changed since the last run**: new listings, new ads, new jobs, new posts, new articles, new events.
 
 Pay per result, no subscription. Works from the Apify Console, the API, n8n, Make, Zapier, and as a tool for AI agents through the [Apify MCP server](https://docs.apify.com/platform/integrations/mcp).
 
@@ -14,6 +14,7 @@ Pay per result, no subscription. Works from the Apify Console, the API, n8n, Mak
 | [Career Site Jobs Scraper](https://apify.com/eladlydev/career-site-jobs-monitor) | Open jobs from Greenhouse, Lever, Ashby, Workday, Workable, SmartRecruiters, Recruitee, Teamtailor and Breezy in one format. Only new jobs on schedule. |
 | [Google News Scraper & New Articles Monitor](https://apify.com/eladlydev/google-news-monitor) | Google News by keyword, topic or publisher with the real publisher link and optional full article text. |
 | [Shopify App Store Reviews Scraper & New Reviews Monitor](https://apify.com/eladlydev/shopify-app-reviews-monitor) | Reviews of any Shopify app with rating, text, store, country and developer replies; alerts on new or low-star reviews. |
+| [Luma Events Scraper & New Events Monitor](https://apify.com/eladlydev/luma-events-monitor) | Luma (lu.ma) events by city, topic or organizer calendar with dates, venues, prices, sold-out status and hosts; alerts on newly listed events. |
 | [Telegram Channel Scraper & New Post Monitor](https://apify.com/eladlydev/telegram-channel-monitor) | Posts from public Telegram channels without an account or API key: text, views, reactions, media, links. |
 | [Pinterest Search Scraper & New Pins Monitor](https://apify.com/eladlydev/pinterest-search-monitor) | Pins by keyword with full-size image, video links, creator and board. Only new pins on schedule. |
 | [YouTube Transcript Scraper](https://apify.com/eladlydev/youtube-transcript-scraper) | Transcripts in bulk with timestamps, plain text and SRT, any language, optional translation. |
