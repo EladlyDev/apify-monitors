@@ -49,6 +49,8 @@ Small Python scripts in [`examples/`](examples) (standard library only, set `API
 | [`new_jobs_to_csv.py`](examples/new_jobs_to_csv.py) | Appends newly posted jobs from company career pages to a CSV file. |
 | [`youtube_transcript.py`](examples/youtube_transcript.py) | Prints a YouTube video's transcript as plain text. |
 | [`news_digest.py`](examples/news_digest.py) | Builds a Markdown news digest for your topics from Google News. |
+| [`shopify_reviews_to_slack.py`](examples/shopify_reviews_to_slack.py) | Posts every new review of your Shopify app (and competitors') to Slack. |
+| [`luma_events_digest.py`](examples/luma_events_digest.py) | Builds a "what's on this week" Markdown list of AI and tech events from Luma. |
 
 ## Monitor mode
 
