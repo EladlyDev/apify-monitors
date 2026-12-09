@@ -1,6 +1,6 @@
 # Web monitors on Apify: get only what is new
 
-Ten ready-to-run scrapers and monitors by [EladlyDev](https://apify.com/eladlydev). Each one reads public pages without a login, returns clean JSON, and can run on a schedule so that every run returns **only what changed since the last run**: new listings, new ads, new jobs, new posts, new articles.
+Eleven ready-to-run scrapers and monitors by [EladlyDev](https://apify.com/eladlydev). Each one reads public pages without a login, returns clean JSON, and can run on a schedule so that every run returns **only what changed since the last run**: new listings, new ads, new jobs, new posts, new articles.
 
 Pay per result, no subscription. Works from the Apify Console, the API, n8n, Make, Zapier, and as a tool for AI agents through the [Apify MCP server](https://docs.apify.com/platform/integrations/mcp).
 
