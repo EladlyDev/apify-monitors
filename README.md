@@ -40,7 +40,7 @@ for item in client.dataset(run['defaultDatasetId']).iterate_items():
 
 ## Ready-made recipes
 
-**Live demo:** [AI & Tech Events Radar](https://eladlydev.github.io/events-radar/), a site rebuilt daily from the Luma Events Monitor ([source](https://github.com/EladlyDev/events-radar)).
+**Live demos:** [AI & Tech Events Radar](https://eladlydev.github.io/events-radar/) (rebuilt daily from the Luma Events Monitor, [source](https://github.com/EladlyDev/events-radar)) and [AI Jobs Radar](https://eladlydev.github.io/ai-jobs-radar/) (rebuilt daily from the Career Site Jobs Monitor, [source](https://github.com/EladlyDev/ai-jobs-radar)).
 
 Small Python scripts in [`examples/`](examples) (standard library only, set `APIFY_TOKEN` and run):
 
