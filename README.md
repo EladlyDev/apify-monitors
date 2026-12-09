@@ -40,6 +40,8 @@ for item in client.dataset(run['defaultDatasetId']).iterate_items():
 
 ## Ready-made recipes
 
+**Live demo:** [AI & Tech Events Radar](https://eladlydev.github.io/events-radar/), a site rebuilt daily from the Luma Events Monitor ([source](https://github.com/EladlyDev/events-radar)).
+
 Small Python scripts in [`examples/`](examples) (standard library only, set `APIFY_TOKEN` and run):
 
 | Script | What it does |
