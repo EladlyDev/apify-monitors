@@ -40,7 +40,7 @@ for item in client.dataset(run['defaultDatasetId']).iterate_items():
 
 ## Ready-made recipes
 
-**Live demos** (free sites rebuilt daily from these Actors): [AI Jobs Radar](https://eladlydev.github.io/ai-jobs-radar/) (Career Site Jobs Monitor, [source](https://github.com/EladlyDev/ai-jobs-radar)), [AI & Tech Events Radar](https://eladlydev.github.io/events-radar/) (Luma Events Monitor, [source](https://github.com/EladlyDev/events-radar)), [B2B Ads Radar](https://eladlydev.github.io/b2b-ads-radar/) (LinkedIn Ad Library Monitor, [source](https://github.com/EladlyDev/b2b-ads-radar)).
+**Live demos** (free sites rebuilt daily from these Actors): [AI Jobs Radar](https://eladlydev.github.io/ai-jobs-radar/) (Career Site Jobs Monitor, [source](https://github.com/EladlyDev/ai-jobs-radar)), [AI & Tech Events Radar](https://eladlydev.github.io/events-radar/) (Luma Events Monitor, [source](https://github.com/EladlyDev/events-radar)), [B2B Ads Radar](https://eladlydev.github.io/b2b-ads-radar/) (LinkedIn Ad Library Monitor, [source](https://github.com/EladlyDev/b2b-ads-radar)), [Shopify App Radar](https://eladlydev.github.io/shopify-app-radar/) (Shopify App Store Reviews Scraper, [source](https://github.com/EladlyDev/shopify-app-radar)).
 
 Small Python scripts in [`examples/`](examples) (standard library only, set `APIFY_TOKEN` and run):
 
